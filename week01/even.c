@@ -7,12 +7,12 @@ int main(void)
 	
 	scanf("%d",&even);
 	
-	if(even%2!=0)
+	if(even%2!=0)//如果even取余2不等于0
 	{
 		
 		printf("%d是奇数",even);
 	}
-	else
+	else//反之even取余等于0
 	{
 		printf("%d是偶数",even);
 	}
